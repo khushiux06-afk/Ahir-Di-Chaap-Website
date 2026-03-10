@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahir Di Chaap - Authentic North Indian & Mughlai Street Food</title>
+    <meta name="description" content="Ahir Di Chaap offers the best North Indian, Mughlai, and Street Food in town. Experience our famous Special Veg Tandoori Items, Special Veg Gravy, and more.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-bowl-food"></i>
+                Ahir Di Chaap
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <span class="hero-badge">Authentic Taste</span>
+            <h1>A Culinary Haven of <br><span class="highlight">Tradition & Innovation</span></h1>
+            <p>Experience the finest North Indian, Mughlai, and Street Food. Our famous chaap dishes are crafted with passion and the highest quality ingredients for a delightful flavor in every bite.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-pad" id="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <!-- Placeholder for about image, will generate later if needed -->
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=1000&auto=format&fit=crop" alt="Delicious Indian Food">
+                    <div class="experience-badge">
+                        <span class="number">10+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Discover Our Story</span>
+                <h2 class="section-title">The Best <span class="highlight">Soya Chaap</span> in Town</h2>
+                <p>At Ahir Di Chaap, we bring you the authentic flavors of North India. Our passion for culinary excellence is reflected in every dish we serve.</p>
+                <p>We are renowned for our signature **Soya Chaap** - perfectly marinated, slow-cooked in a traditional tandoor, and infused with aromatic spices that will tantalize your taste buds. From the creamy Malai Chaap to the fiery Punjabi Chaap, our menu is a celebration of vegetarian delights.</p>
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="ph ph-fire"></i>
+                        <span>Traditional Tandoor Cooking</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ph ph-leaf"></i>
+                        <span>100% Pure Vegetarian</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ph ph-star"></i>
+                        <span>Premium Ingredients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section-pad block-bg" id="menu">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Explore Our Offerings</span>
+                <h2 class="section-title">Our <span class="highlight">Menu</span></h2>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="menu-filter active" data-filter="all">All</button>
+                <button class="menu-filter" data-filter="tandoori">Veg Tandoori</button>
+                <button class="menu-filter" data-filter="fried">Veg Fried</button>
+                <button class="menu-filter" data-filter="gravy">Veg Gravy</button>
+                <button class="menu-filter" data-filter="breads">Breads</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Tandoori Items -->
+                <div class="menu-category-block" data-category="tandoori">
+                    <div class="category-header">
+                        <i class="ph ph-fire"></i>
+                        <h3>Special Veg Tandoori Items</h3>
+                    </div>
+                    <ul class="menu-items-list">
+                        <li><span class="item-name">Malai Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Afgani Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Paneer Tikka</span> <span class="item-price">120/180</span></li>
+                        <li><span class="item-name">Achari Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Punjabi Chaap Spicy</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Hariyali Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Stuff Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Lemon Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Fish Tikka</span> <span class="item-price">120/180</span></li>
+                        <li><span class="item-name">Veg Chicken Tikka</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Tanduri Leg Piece</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Kabab</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Sunny Leone Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Mushroom</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Lemon Chicken Tikka</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Khalifa Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Baby Doi Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Afgani Chicken</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Garlic Chaap</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Veg Mix Tandoori Platter</span> <span class="item-price">160</span></li>
+                        <li><span class="item-name">Veg Tandoori Platter</span> <span class="item-price">110/160</span></li>
+                        <li><span class="item-name">Tandoori Momos</span> <span class="item-price">110</span></li>
+                    </ul>
+                </div>
+
+                <!-- Fried Items -->
+                <div class="menu-category-block" data-category="fried">
+                    <div class="category-header">
+                        <i class="ph ph-cooking-pot"></i>
+                        <h3>Special Veg Fried Items</h3>
+                    </div>
+                    <ul class="menu-items-list">
+                        <li><span class="item-name">Veg Orle Fish</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg KF.CC Vinsh</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg KF.CC Crispy</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg KFCC Leg Piece</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg KFCC Chicken Lolipop</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg Chilli Chicken</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg Boti Chicken (Mushroom)</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg Chicken Pakoda</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg Japanis Lolipop</span> <span class="item-price">100/160</span></li>
+                        <li><span class="item-name">Veg Fried Mix Platter</span> <span class="item-price">160</span></li>
+                        <li><span class="item-name">Baby Doll Chaap</span> <span class="item-price">100/160</span></li>
+                    </ul>
+                </div>
+
+                <!-- Gravy Items -->
+                <div class="menu-category-block" data-category="gravy">
+                    <div class="category-header">
+                        <i class="ph ph-bowl-food"></i>
+                        <h3>Special Veg Gravy</h3>
+                    </div>
+                    <ul class="menu-items-list">
+                        <li><span class="item-name">Veg Beli Ram Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Mutton Gravy Chaap</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Butter Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Rara Meat</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Keema Kalegi</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Handi Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Tawa Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Special Dal Makhni</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Kadhai Paneer</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Kadhai Lemon Paneer</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Shahi Paneer</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Dharti Ke Nazare (Gravy Chaap)</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Aaye Din Bahar (Gravy Chaap)</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Tawa Chaap</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Korma</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Korma Paneer</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Chicken Do Pyaza</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Egg Curry</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Creamy Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Rogan Josh Gravy Chaap</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Kathi Kabab</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Paneer Labab</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Paneer Labadar</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Sweet Sixty Gravy</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg Chulbuli Chicken</span> <span class="item-price">110/180</span></li>
+                        <li><span class="item-name">Veg FishCurry</span> <span class="item-price">110/180</span></li>
+                    </ul>
+                </div>
+
+                <!-- Breads -->
+                <div class="menu-category-block" data-category="breads">
+                     <div class="category-header">
+                        <i class="ph ph-bread"></i>
+                        <h3>Breads</h3>
+                    </div>
+                    <ul class="menu-items-list">
+                        <li><span class="item-name">Tandoori Roti</span> <span class="item-price">10</span></li>
+                        <li><span class="item-name">Tandoori Butter Roti</span> <span class="item-price">12</span></li>
+                        <li><span class="item-name">Rumali</span> <span class="item-price">12</span></li>
+                        <li><span class="item-name">Butter Naan</span> <span class="item-price">25</span></li>
+                        <li><span class="item-name">Plain Naan</span> <span class="item-price">20</span></li>
+                        <li><span class="item-name">Lachha Parantha</span> <span class="item-price">25</span></li>
+                        <li><span class="item-name">Stuff Naan</span> <span class="item-price">35</span></li>
+                        <li><span class="item-name">Missi Roti</span> <span class="item-price">25</span></li>
+                        <li><span class="item-name">Stuff Parantha</span> <span class="item-price">40</span></li>
+                        <li><span class="item-name">Aloo Naan</span> <span class="item-price">40</span></li>
+                        <li><span class="item-name">Aloo Parantha</span> <span class="item-price">40</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer class="footer section-pad" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#" class="logo footer-logo">
+                    <i class="ph-fill ph-bowl-food"></i>
+                    Ahir Di Chaap
+                </a>
+                <p>Authentic North Indian and Mughlai Street Food. Experience the best Soya Chaap in town, crafted with passion and traditional recipes.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>
+                        <i class="ph-fill ph-map-pin"></i>
+                        <span>Lal Kuan Industrial Area, Ghaziabad, Uttar Pradesh</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-phone"></i>
+                        <span>+91 98765 43210</span> <!-- Placeholder number -->
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-clock"></i>
+                        <span>Mon - Sun: 2:00 PM - 11:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-map">
+                <h3>Find Us</h3>
+                <a href="https://maps.app.goo.gl/anyPLb4TGLxS7zjF9" target="_blank" class="map-link">
+                    <div class="map-placeholder">
+                        <i class="ph-fill ph-map-trifold"></i>
+                        <span>View on Google Maps</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ahir Di Chaap. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/gallery.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/service.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/about-us.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/contact-us.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/blog-single.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/3.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/2.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/our-blog.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/check-out.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-3.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-2.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-single.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/our-meal-list.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-4.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/index.html",
+		"/C/Users/LENOVO PC/.gemini/antigravity/playground/fusion-observatory/ahir-di-chaap/index.html",
+		"/C/Users/LENOVO PC/Downloads/easemydeal-fintech-super-app/index.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/home1.html",
+		"/C/Users/LENOVO PC/Downloads/index.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/home2.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-single - Copy.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-3 - Copy.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/meal-2 - Copy.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/index.html",
+		"/C/Users/LENOVO PC/Desktop/New folder (2)/food/webstrot.com/html/lunchbox/lunchbox/our-chef.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/about.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/blog_details.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/blogs.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/chefs.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/contact.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/menu_details.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/menu.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/testimonial.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/index-2.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/css/style.css",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/index.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_address_edit.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/404.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_address.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_info_edit.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_address_new.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_review.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_wishlist.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_order_invoice.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_change_password.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard_order.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/sign_in.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/sign_up.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/terms_condition.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/privacy_policy.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/payment.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/faq.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/check_out.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/cart_view.html",
+		"/C/Users/LENOVO PC/Desktop/Food Ordering System/food order/html.narzotech.com/regfood/dashboard.html"
+	],
+	"find":
+	{
+		"height": 24.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 24.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "index.sublime-project",
+	"replace":
+	{
+		"height": 44.8
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 150.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
